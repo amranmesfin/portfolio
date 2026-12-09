@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Amran Mesfin - Computer Science student at VCU. Web design, AI, and cybersecurity." />
+    <link rel="stylesheet" href="style.css" />
+    <title>Amran Mesfin | Portfolio</title>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+      <a href="#home" class="logo">amran<span>.</span></a>
+
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#github">GitHub</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-buttons">
+        <button class="icon-btn" id="theme-btn" aria-label="Switch theme">☾</button>
+        <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero" id="home">
+        <p class="greeting" id="greeting">Hello!</p>
+        <h1>I'm <span class="highlight">Amran Mesfin</span></h1>
+        <p class="role">
+          I'm a <span class="typed" id="typed"></span><span class="cursor">|</span>
+        </p>
+        <p class="hero-text">
+          Computer Science student at VCU who loves building things that look
+          good and work even better. Creativity is how I lead in every role.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">See my work</a>
+          <a href="#contact" class="btn btn-outline">Say hi</a>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section reveal" id="about">
+        <h2 class="section-title">About me</h2>
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="avatar">AM</div>
+            <p class="pronounce">pronounced <em>"Ahm-ron"</em></p>
+          </div>
+          <div class="about-text">
+            <p>
+              I'm a <strong>B.A. Computer Science</strong> student at
+              <strong>Virginia Commonwealth University</strong> with minors in
+              <strong>Artificial Intelligence</strong> and
+              <strong>Mixed &amp; Immersive Reality Studies</strong>, graduating
+              in May 2027.
+            </p>
+            <p>
+              My interests sit where design meets tech: UI/UX design, AI,
+              cybersecurity, and software engineering. I'm still exploring, and
+              I like it that way.
+            </p>
+            <ul class="stats">
+              <li><span class="stat-number" data-target="6">0</span> web projects</li>
+              <li><span class="stat-number" data-target="2">0</span> minors</li>
+              <li><span class="stat-number" data-target="2027">0</span> graduation</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section class="section reveal" id="experience">
+        <h2 class="section-title">Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="date">Summer 2026</span>
+            <h3>Threat Management Intern</h3>
+            <p class="company">GE Vernova</p>
+            <p>
+              Worked with Splunk, PowerShell, and the MITRE ATT&amp;CK framework
+              on the threat management team.
+            </p>
+          </div>
+          <div class="timeline-item">
+            <span class="date">2026</span>
+            <h3>STARS AI Scholar</h3>
+            <p class="company">STARS AI Scholars Program</p>
+            <p>Selected for the 2026 AI Scholars cohort focused on K-12 AI education.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="date">Fall 2026</span>
+            <h3>Team Project: RVA FoodLink</h3>
+            <p class="company">CMSC 355 - Software Engineering, VCU</p>
+            <p>Helped build a directory of food resources in Richmond with my team.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="section reveal" id="projects">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">Built in CREA 330 - Interdisciplinary Web Design</p>
+
+        <div class="filters" id="filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="game">Games</button>
+          <button class="filter-btn" data-filter="api">APIs</button>
+          <button class="filter-btn" data-filter="media">Audio</button>
+        </div>
+
+        <!-- Project cards are added here by JavaScript -->
+        <div class="projects-grid" id="projects-grid"></div>
+      </section>
+
+      <!-- GitHub -->
+      <section class="section reveal" id="github">
+        <h2 class="section-title">Fresh from GitHub</h2>
+        <p class="section-subtitle">Pulled live from the GitHub API every time the page loads</p>
+        <div class="repo-list" id="repo-list">
+          <p class="loading">Loading repositories...</p>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="section reveal" id="skills">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>Fetch &amp; APIs</span>
+          <span>Git &amp; GitHub</span>
+          <span>VS Code</span>
+          <span>Splunk</span>
+          <span>PowerShell</span>
+          <span>MITRE ATT&amp;CK</span>
+          <span>UI/UX Design</span>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section reveal" id="contact">
+        <h2 class="section-title">Let's connect</h2>
+        <form class="contact-form" id="contact-form" novalidate>
+          <input type="text" id="name" placeholder="Your name" />
+          <input type="email" id="email" placeholder="Your email" />
+          <textarea id="message" rows="4" placeholder="Your message"></textarea>
+          <p class="form-message" id="form-message"></p>
+          <button type="submit" class="btn">Send message</button>
+        </form>
+        <a href="https://github.com/amranmesfin" class="github-link" target="_blank">
+          github.com/amranmesfin
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <p>Designed &amp; built by Amran Mesfin &copy; <span id="year"></span></p>
+    </footer>
+
+    <button class="to-top" id="to-top" aria-label="Back to top">↑</button>
+  </body>
+</html>
