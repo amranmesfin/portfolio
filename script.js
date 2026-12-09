@@ -28,6 +28,15 @@ const projects = [
     color: '#8e4585',
   },
   {
+    title: 'Sound Board',
+    emoji: '🎛️',
+    description: 'Six sound buttons made with a loop. Press keys 1 to 6 to play them too.',
+    tags: ['Audio', 'Arrays', 'Keyboard Events'],
+    category: 'media',
+    repo: 'sound-board',
+    color: '#b0254f',
+  },
+  {
     title: 'Music Player',
     emoji: '🎧',
     description: 'A burgundy music player with play, pause, skip, and a progress bar.',
@@ -37,6 +46,15 @@ const projects = [
     color: '#7a1f3d',
   },
   {
+    title: 'Dad Jokes',
+    emoji: '😆',
+    description: 'A "don\'t laugh" challenge that fetches a new dad joke from an API.',
+    tags: ['Fetch', 'Async/Await', 'API'],
+    category: 'api',
+    repo: 'dad-jokes',
+    color: '#ec6f9a',
+  },
+  {
     title: 'Speak Number Game',
     emoji: '🎰',
     description: 'Guess a number between 1 and 100 by saying it out loud.',
@@ -44,6 +62,15 @@ const projects = [
     category: 'game api',
     repo: 'speak-number-game',
     color: '#b0254f',
+  },
+  {
+    title: 'Chrome Extension',
+    emoji: '🛜',
+    description: 'An extension that finds a word on any website and gives it a pink color animation.',
+    tags: ['Recursion', 'DOM', 'Manifest V3'],
+    category: 'tool',
+    repo: 'chrome-extension',
+    color: '#8e4585',
   },
   {
     title: 'Canvas Galaxy',
@@ -62,6 +89,15 @@ const projects = [
     category: 'game',
     repo: 'sweet-catch-game',
     color: '#ec6f9a',
+  },
+  {
+    title: 'Video Player',
+    emoji: '📺',
+    description: 'A custom video player with play, pause, stop, scrubbing, and a timestamp.',
+    tags: ['Video API', 'Range Input', 'Events'],
+    category: 'media',
+    repo: 'video-player',
+    color: '#7a1f3d',
   },
   {
     title: 'Lyric Lounge',
